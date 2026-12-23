@@ -15,7 +15,25 @@ description: Give an SEO agent real data, hard limits and a deploy check, and ve
 **Every number must come from a tool the agent called or a page it fetched.** Models happily invent search volumes and click counts. OpenAI's researchers [explain why](https://openai.com/index/why-language-models-hallucinate/): training and benchmarks "reward guessing over acknowledging uncertainty", and rare facts like your page's clicks can't be predicted from patterns. If the agent can't check a number, it writes "not checked".
 
 > [!TRICK] Catch a model that makes up numbers
-> Ask the agent for your top 5 pages by clicks over the last 3 months, then compare with Search Console → Performance → Pages. If the lists differ, it's guessing. Connect Search Console first: mcp-gsc (AminForou/mcp-gsc on GitHub) is a free local connector that's read-only by default.
+> Ask the agent for your top 5 pages by clicks over the last 3 months, then compare with Search Console → Performance → Pages. If the lists differ, it's guessing. Connect Search Console first: Google's own server below, or mcp-gsc (AminForou/mcp-gsc on GitHub), a free local connector that's read-only by default.
+
+> [!TRICK] Connect Google's own Search Console server
+> Google runs an MCP server for Search Console at `https://searchconsole.googleapis.com/mcp`. Google hasn't announced or documented it: SEOs found it, and [Search Engine Roundtable](https://www.seroundtable.com/google-search-console-mcp-42834.html) reported it on 22 December 2026. Setup, as Birkhoff posted it:
+>
+> 1. In Google Cloud, enable the [Search Console API](https://console.cloud.google.com/marketplace/product/google/searchconsole.googleapis.com).
+> 2. Set up the [OAuth consent screen](https://console.cloud.google.com/auth/overview), then create an OAuth client of type Desktop app under [Clients](https://console.cloud.google.com/auth/clients).
+> 3. Put the server address, the client ID and secret, and the read-only scope `https://www.googleapis.com/auth/webmasters.readonly` in your agent's connector settings. Keep the secret out of prompts and shared files.
+> 4. Sign in with the Google account that has your sites. Google warns that it "hasn't verified this app": it shows that for [any app it hasn't reviewed](https://support.google.com/cloud/answer/7454865) that asks for data like this, your own included. Continue only if the screen names the app and support email you set up in step 2, and only for the read-only scope. If someone else sent you the sign-in link, stop.
+>
+> It has two read-only tools. `sites_list` lists your properties. `query` returns clicks, impressions, CTR and position by date, page, query, country or device. Set its scope to generative AI to see AI Overviews and AI Mode traffic on its own: data starts on 18 May 2026, with [no average position](https://developers.google.com/webmaster-tools/v1/searchanalytics/query).
+>
+> A prompt from Fabien (@fabienr34), an SEO consultant, finds pages that compete for the same searches, the check to run before you merge two pages (*Improve the pages that already rank*):
+>
+> ```
+> Find the queries where several URLs from my site regularly show up in Google. Flag changes in which URL ranks highest, and the cases that may point to cannibalisation.
+> ```
+>
+> Google can change or remove an unannounced server without notice. If it stops answering, switch to mcp-gsc.
 
 ## Give it three permission tiers
 
@@ -97,9 +115,13 @@ Two companies that sell SEO tools, Distribb and ChatSEO, wrote most of the artic
 
 - [Adam Kalai and others, OpenAI, *Why language models hallucinate* (2025)](https://openai.com/index/why-language-models-hallucinate/)
 - [OWASP GenAI Security Project: LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)
+- [Barry Schwartz, Search Engine Roundtable, *Google Search Console MCP Leaked* (2026)](https://www.seroundtable.com/google-search-console-mcp-42834.html)
+- [Google Search Console API: Search Analytics query reference](https://developers.google.com/webmaster-tools/v1/searchanalytics/query)
+- [Google Cloud Console Help: Unverified apps](https://support.google.com/cloud/answer/7454865)
 - [Claude Code docs: Hooks reference](https://code.claude.com/docs/en/hooks)
 - [Google Search Central: Introduction to robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro)
 - [Google Search Central: Consolidate duplicate URLs](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)
 - [OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots)
 - [@TheoAGI: the one SEO/GEO playbook distilled from 66 articles](https://x.com/TheoAGI/status/2120163220312699025)
 - [@NicholasDulait: the top 10 AI SEO repos on GitHub](https://x.com/NicholasDulait/status/2124496217233314057)
+- [@fabienr34: Google's own Search Console MCP server, setup and prompts](https://x.com/fabienr34/status/2135464623382184244)

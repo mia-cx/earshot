@@ -64,3 +64,4 @@ later	NicholasDulait	2124496217233314057	top 10 AI SEO repos
 later	michael_chomsky	2124703302814433577	
 later	coldemailchris	2124591211985952946	
 later	SearchForRyan	2133849732757836172	semantic content audit with embeddings
+later	fabienr34	2135464623382184244	Google's own Search Console MCP server
