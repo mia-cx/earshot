@@ -57,6 +57,23 @@ Give changes time to show up. Google's [SEO Starter Guide](https://developers.go
 - Merge pages that cover the same thing, and redirect the old URLs to the merged one.
 - Rewrite weak titles (see *Test titles for quick wins*).
 
+**Pages can overlap in meaning without sharing words.** Google's [neural matching](https://developers.google.com/search/docs/appearance/ranking-systems-guide) matches the concepts in a search to the concepts in a page, not just its words. An embedding model turns each page into a list of numbers that captures its meaning, so you can measure how close any two pages are.
+
+> [!TRICK] Map your pages by meaning
+> From @SearchForRyan, a former SEO consultant, who had an AI model build this audit as two Python scripts:
+>
+> 1. Embed every page with two free models, [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) and [BGE](https://huggingface.co/BAAI/bge-small-en-v1.5), and score how close each pair of pages is.
+> 2. Score each page against your main keyword and the related searches around it, to see which ones your content doesn't answer yet.
+> 3. Label each page by topic and plot them, so overlapping pages and loose clusters show at a glance.
+> 4. Map the internal links within each cluster, so you notice when a cluster stops linking together.
+> 5. Turn the scores into a brief: which pages to rewrite, which to merge.
+>
+> Their own plot shows 783 of 881 pages packed into one tight cluster of local directory pages. A cluster that tight is the first place to look for near-duplicates.
+>
+> Close in meaning doesn't prove two pages compete. Before you merge a pair, open each page's Queries tab in Search Console. Merge only if both show for the same searches.
+>
+> They report 45% more traffic within 7 days. That's one person's claim, and faster than the few weeks Google says changes take to show.
+
 ## Answer the question up front
 
 **Put the answer in the first two paragraphs.** Journalists call this the inverted pyramid. Amy Schade at the [Nielsen Norman Group](https://www.nngroup.com/articles/inverted-pyramid/) explains why it fits the web: people skim, and can stop at any point and still get the main idea. Skip the 300-word warm-up story.
@@ -146,8 +163,12 @@ These checks repeat, so hand them to an agent with a written playbook. Borja Fat
 - [Amy Schade, Nielsen Norman Group, *Inverted Pyramid: Writing for Comprehension* (2018)](https://www.nngroup.com/articles/inverted-pyramid/)
 - [Google Search Central: Control your snippets in search results](https://developers.google.com/search/docs/appearance/snippet)
 - [Google Search Central: SEO link best practices](https://developers.google.com/search/docs/crawling-indexing/links-crawlable)
+- [Google Search Central: A guide to Google Search ranking systems](https://developers.google.com/search/docs/appearance/ranking-systems-guide)
+- [Sentence Transformers: all-MiniLM-L6-v2 model card](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+- [BAAI: bge-small-en-v1.5 model card](https://huggingface.co/BAAI/bge-small-en-v1.5)
 - [@asaio87: query-gap refresh, intro check and internal link prompts](https://x.com/asaio87/status/2119171723849245031)
 - [@borjafat: refresh moves, internal links and the Claude SEO playbook](https://x.com/borjafat/status/2116164330014007296)
 - [@borjafat: running SEO with Claude and Search Console](https://x.com/borjafat/status/2119227612258054502)
 - [@NicholasDulait: the weekly positions 5 to 15 loop](https://x.com/NicholasDulait/status/2120063043614716174)
 - [@TheoAGI: the one SEO/GEO playbook distilled from 66 articles](https://x.com/TheoAGI/status/2120163220312699025)
+- [@SearchForRyan: a content audit that maps pages by meaning](https://x.com/SearchForRyan/status/2133849732757836172)

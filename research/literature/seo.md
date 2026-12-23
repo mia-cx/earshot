@@ -188,6 +188,10 @@ Where a claim wasn't supported, the check names the fix made in the lesson.
 - No length limit; truncated to fit the screen. **Supported**: title-link and snippet docs.
 - Every page you care about gets at least one internal link with descriptive anchors. **Supported**: link best practices.
 - 3 to 5 internal links per article. **One person's claim** (@asaio87), labelled.
+- Neural matching matches "representations of concepts in queries and pages". **Supported**: ranking systems guide.
+- all-MiniLM-L6-v2 and BGE embed text for clustering and semantic search. **Supported**: both model cards.
+- Pages close in meaning compete for the same searches. **Unsupported** as stated: Google publishes nothing on it. Fixed: the trick checks Search Console for shared queries before any merge.
+- 45% more traffic in 7 days from the audit (@SearchForRyan). **One person's claim**, no baseline, shorter than the Starter Guide's few weeks. Labelled.
 - The weekly Claude setup and the new-domain order. **One person's claim** (Borja Fat; TheoAGI), labelled.
 
 ## Test titles for quick wins (`title-tests.md`)
