@@ -259,6 +259,11 @@ Where a claim wasn't supported, the check names the fix made in the lesson.
 
 - Training rewards guessing; rare facts can't be predicted. **Supported**: OpenAI.
 - mcp-gsc is free, local and read-only by default. **Supported**: its README.
+- Google runs an unannounced Search Console MCP server at `searchconsole.googleapis.com/mcp`. **Supported**: Search Engine Roundtable (22 December 2026), and the server's own `tools/list`, read 23 December 2026: `sites_list` and `query`, both marked read-only.
+- Setup: enable the API, Desktop app OAuth client, `webmasters.readonly` scope, continue past the unverified-app warning. **One person's claim** (Birkhoff, via Search Engine Roundtable), consistent with Google Cloud's OAuth flow for your own client.
+- AI Overviews and AI Mode data alone via the generative AI scope, from 18 May 2026, with no average position. **Supported**: the Search Analytics query reference and the tool's schema.
+- No per-query detail for AI data (@fabienr34). **Unverified**: the reference lists no such limit. Left out.
+- The cannibalisation prompt is @fabienr34's, translated from French. Google publishes nothing on cannibalisation (see above), so the lesson frames it as finding pages that share searches.
 - OWASP "recommends three fixes". **Overstated**: OWASP lists eight mitigations; the three named are among them. Fixed: "its fixes include".
 - A `PreToolUse` hook blocks a tool call with exit code 2. **Supported**: hooks reference.
 - `noindex` removes a page, a canonical can swap the URL, robots.txt stops crawling. **Supported**: robots and canonical docs.
