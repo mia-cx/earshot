@@ -22,8 +22,8 @@ description: Give an SEO agent real data, hard limits and a deploy check, and ve
 >
 > 1. In Google Cloud, enable the [Search Console API](https://console.cloud.google.com/marketplace/product/google/searchconsole.googleapis.com).
 > 2. Set up the [OAuth consent screen](https://console.cloud.google.com/auth/overview), then create an OAuth client of type Desktop app under [Clients](https://console.cloud.google.com/auth/clients).
-> 3. Give your agent the server address, the client ID and secret, and the read-only scope `https://www.googleapis.com/auth/webmasters.readonly`.
-> 4. Sign in with the Google account that has your sites. Google warns that it "hasn't verified this app". It's your own client, so continue.
+> 3. Put the server address, the client ID and secret, and the read-only scope `https://www.googleapis.com/auth/webmasters.readonly` in your agent's connector settings. Keep the secret out of prompts and shared files.
+> 4. Sign in with the Google account that has your sites. Google warns that it "hasn't verified this app": it shows that for [any app it hasn't reviewed](https://support.google.com/cloud/answer/7454865) that asks for data like this, your own included. Continue only if the screen names the app and support email you set up in step 2, and only for the read-only scope. If someone else sent you the sign-in link, stop.
 >
 > It has two read-only tools. `sites_list` lists your properties. `query` returns clicks, impressions, CTR and position by date, page, query, country or device. Set its scope to generative AI to see AI Overviews and AI Mode traffic on its own: data starts on 18 May 2026, with [no average position](https://developers.google.com/webmaster-tools/v1/searchanalytics/query).
 >
@@ -117,6 +117,7 @@ Two companies that sell SEO tools, Distribb and ChatSEO, wrote most of the artic
 - [OWASP GenAI Security Project: LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)
 - [Barry Schwartz, Search Engine Roundtable, *Google Search Console MCP Leaked* (2026)](https://www.seroundtable.com/google-search-console-mcp-42834.html)
 - [Google Search Console API: Search Analytics query reference](https://developers.google.com/webmaster-tools/v1/searchanalytics/query)
+- [Google Cloud Console Help: Unverified apps](https://support.google.com/cloud/answer/7454865)
 - [Claude Code docs: Hooks reference](https://code.claude.com/docs/en/hooks)
 - [Google Search Central: Introduction to robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro)
 - [Google Search Central: Consolidate duplicate URLs](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)
