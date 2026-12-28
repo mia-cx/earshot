@@ -26,6 +26,16 @@ Keep a fixed list of real buying prompts (see *Track the questions buyers ask AI
 > 6. Rerun the same prompts. Track visibility and activated users.
 > 7. Double down on what moved.
 
+> [!TRICK] Test one buyer constraint
+> [OpenAI](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization) says ChatGPT can use what it remembers about you to decide what to search for. Jam, which sells AI visibility software, suggests testing what changes when you add a detail from a real buyer.
+>
+> 1. Start a [Temporary Chat](https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt). Choose **Unpersonalized** before typing if available. A personalised temporary chat can still use memory. Location can affect either setting.
+> 2. Ask "Which meeting notes app would you recommend for a sales team?"
+> 3. Start a fresh chat with the same settings. Ask the same question and add "We can't invite a recording bot to client calls."
+> 4. Repeat both versions several times, starting a fresh chat each time. Count recommendations per app for each version. Log cited pages separately.
+>
+> If your app disappears whenever the buyer rules out bots, check the cited pages. Can a buyer find out how to record without one? If your app requires a bot, you've found a poor fit.
+
 ## Diagnose before you create
 
 When you lose a prompt, the reflex is to write a new article. Most lost prompts don't need one. Find the cause first:
@@ -95,9 +105,12 @@ TheoAGI quotes an unpublished vendor dataset (44,070 citations across 10 brands)
 - [Dmitrij Żatuchin, *Cited Web Sources in LLM Answers about Brands: A Multilingual Audit* (2026)](https://arxiv.org/abs/2606.25787)
 - [OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots)
 - [OpenAI: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)
+- [OpenAI on search ranking and personalisation](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization)
+- [OpenAI on Temporary Chat settings](https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt)
 - [Perplexity: Perplexity crawlers](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)
 - [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
 - [Discovered Labs: How Granola grew monthly activated users from AI search 4,600%](https://discoveredlabs.com/case-studies/granola)
+- [@spreadjam on testing recommendations with buyer context](https://x.com/spreadjam/status/2137259156029767964)
 - [@wespreadjam: Granola's diagnose-then-fix loop and own/claim/earn/contest](https://x.com/wespreadjam/status/2115568290307469548)
 - [@wespreadjam: Ramp's rerun-and-measure experiments](https://x.com/wespreadjam/status/2117333079106932897)
 - [@borjafat: finding gaps in AI recommendations](https://x.com/borjafat/status/2116164330014007296)

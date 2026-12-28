@@ -41,15 +41,29 @@ Search each phrase and look at what ranks. Live results show Google's current re
 
 ## Build the pages buyers check before paying
 
-Before paying, buyers look for the same five answers. Give each its own page:
+Start with the question holding up a sale. These five kinds of pages can answer it.
 
-- **Pricing**: real prices and plan limits on one page. Publish discount terms. Put trial terms next to the signup button.
-- **Comparisons**: your product against each rival, judged on the same criteria for both.
-- **"Alternative to X"**: why people switch away from X, and what they get instead.
-- **Migration guides**: how to move from each competitor to you.
-- **Feature and integration demos**: answer the objections that stall a sale.
+- **Pricing.** "What will our whole team pay?" [Figma](https://www.figma.com/pricing/) prices each kind of seat separately. Show plan limits, discount terms and trial terms beside signup.
+- **Comparisons.** "Which of these two fits?" [Asana](https://asana.com/compare/asana-vs-trello) puts both products in the same table, including features Trello has too.
+- **Alternatives.** "What could we switch to?" [Zapier](https://zapier.com/blog/slack-alternatives/) groups Slack replacements by the reason to switch, from voice chat to self-hosting.
+- **Migration guides.** "What can we bring with us?" Show how to move from each competitor and what gets left behind.
+- **Feature and integration demos.** "Will clients get a Zoom link?" [Calendly](https://calendly.com/integration/zoom) tells you where the link appears when someone books and which plans support it.
 
 Put a trial or demo button on every one.
+
+> [!TRICK] Match the page to the question
+> Look at your last few support emails. Which question could you answer once for everyone? Try one of these six ideas from Qais's list of pages for software companies.
+>
+> | Buyer question | Page to borrow from |
+> | --- | --- |
+> | Can we charge by usage? | **Use case.** [Stripe](https://stripe.com/use-cases/saas) shows how a software company can bill by seat or by usage and handle upgrades. |
+> | What would I earn on each sale? | **Free tool.** [Shopify](https://www.shopify.com/tools/profit-margin-calculator) lets you factor shipping and the cost of winning a customer into the calculation. |
+> | What should I write down? | **Template.** [Atlassian](https://www.atlassian.com/software/confluence/templates/meeting-notes) gives you meeting minutes to reuse, with a place for who does what by when. |
+> | Can I use it yet? | **Changelog.** [Linear](https://linear.app/changelog/2026-12-17-orbit-launches) links to a beta signup and marks another feature as coming soon. |
+> | Is an orphan page a problem? | **Glossary.** [Ahrefs](https://ahrefs.com/seo/glossary/orphan-page) defines the term, shows a page it deliberately left unlinked and explains how to fix accidental ones. |
+> | Can I do this myself? | **Documentation.** [GitHub](https://docs.github.com/en/get-started/using-github/hello-world) walks you through an edit and shows where to check that it reached the main branch. |
+>
+> If a sentence on your pricing page settles the question, put it there. Save a separate page for a job that needs one.
 
 TheoAGI, who read 66 SEO articles for a playbook, says AI answers cite these decision pages ("X vs Y", "X alternatives", "best X for one kind of person", "X pricing") too, because people read them right before choosing. That's TheoAGI's reading, not a measured result.
 
@@ -122,6 +136,7 @@ TheoAGI, who read 66 SEO articles for a playbook, says AI answers cite these dec
 - [Google Search Central: Understanding news topic authority (2023)](https://developers.google.com/search/blog/2023/05/understanding-news-topic-authority)
 - [Google Search Central: SEO link best practices](https://developers.google.com/search/docs/crawling-indexing/links-crawlable)
 - [Google Search Central: Spam policies for Google web search](https://developers.google.com/search/docs/essentials/spam-policies)
+- [@Ahmadullah_Faiz on ten kinds of pages for software companies](https://x.com/Ahmadullah_Faiz/status/2136469261443027094)
 - [@borjafat: buyer keywords, purchase pages, topical authority, programmatic pages](https://x.com/borjafat/status/2116164330014007296)
 - [@korzhov_dm: programmatic SEO from one spreadsheet](https://x.com/korzhov_dm/status/2118984106335756532)
 - [@hridoyreh: keyword research tools](https://x.com/hridoyreh/status/2118957811581526027)

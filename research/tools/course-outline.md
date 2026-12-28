@@ -5,7 +5,7 @@ The course is **Free Game**: marketing and growth learned from zero, rewritten f
 Order teaches from scratch: what marketing is → writing → content and channels → launching and outreach → search → keeping users → agents → judgment and career. Foundations lesson 5 introduces the funnel; later modules fill in its stages.
 
 Each lesson lists the knowledge units it covers, by batch letter and exact `###` heading in `research/analysis/<batch>.md`:
-A = `a-business-content-video.md`, B = `b-x-growth.md`, C = `c-search.md`, D = `d-agents.md`, E = `e-fundamentals-outreach.md`.
+A = `a-business-content-video.md`, B = `b-x-growth.md`, C = `c-search.md`, D = `d-agents.md`, E = `e-fundamentals-outreach.md`, F = `f-buyer-questions.md`.
 Every unit appears in exactly one lesson; duplicates across batches are listed together and must be merged into one treatment.
 
 ---
@@ -189,6 +189,7 @@ Summary: How Google decides, the pages that sell, and improving what already ran
 - `03-pages-that-sell.md` "Build the pages buyers check before paying"
   - C: Pick keywords from buyers' own words and intent
   - C: Build the pages buyers check before paying
+  - F: Match the page to the question
   - C: Build topical authority around a commercial page
   - C: Generate programmatic pages only where each one has distinct facts
   - E: Generate programmatic SEO pages from one spreadsheet (merge with the one above)
@@ -254,6 +255,7 @@ Summary: Get recommended when buyers ask ChatGPT, Claude and Perplexity.
   - E: Track which brands AI assistants cite, weekly
 - `02-the-loop.md` "Fix why AI skips you"
   - C: Run AI visibility as a repeatable experiment loop
+  - F: Test one buyer constraint
   - C: Diagnose a lost prompt before creating anything
   - C: Sort every source shaping an AI answer into own, claim, earn, contest
 - `03-pages-and-places.md` "Be the page AI quotes"

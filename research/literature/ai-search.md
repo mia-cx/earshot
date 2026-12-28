@@ -1,12 +1,15 @@
 # AI search: literature and claim check
 
-Research notes behind `content/ai-search/`. Every source below was opened and read on 2026-11-23. Anything not opened is marked "not verified" and kept out of the lessons.
+Research notes behind `content/ai-search/`. Sources checked on 2026-11-23 unless dated separately. Anything not opened is marked "not verified" and kept out of the lessons.
 
-The claim tables carry the verdicts of an independent audit (2026-11-23) by a reader who did not write the lessons and re-opened every source: **supported**, **overstated**, **misattributed**, **disputed**, **unsupported**, or **one person's claim** (labelled as such in the lesson). Where the lesson changed, the table says how.
+The original claim tables carry the verdicts of an independent audit (2026-11-23) by a reader who did not write the lessons and re-opened every source: **supported**, **overstated**, **misattributed**, **disputed**, **unsupported**, or **one person's claim** (labelled as such in the lesson). Later checks are dated separately.
 
 ## Sources
 
 ### How AI search picks sources (official documentation)
+
+- **OpenAI, [ChatGPT search recommendation, ranking, and personalization](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization)** (checked 28 December 2026). Memory can affect queries and answers. Relevance, recency and intent can influence web results. Other providers can influence the order of related links in the Sources panel. Neither the order nor a citation establishes which product ChatGPT recommends.
+- **OpenAI, [Temporary chat in ChatGPT](https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt)** (checked 28 December 2026). A personalised temporary chat can use existing memories. Where offered, Unpersonalized disables memory, custom instructions and plugins for that conversation. Select it before the first message. Messages in the chat and location can still affect web results.
 
 - **OpenAI: [Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt).** ChatGPT "typically rewrites your query into one or more targeted queries" sent to search providers, may send "additional, more specific queries", and can add saved memories and approximate location to them. Search results and citations "can be incomplete, outdated, or incorrect". The old `9237897-chatgpt-search` URL redirects here.
 - **OpenAI: [Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots).** OAI-SearchBot surfaces sites in ChatGPT search; GPTBot crawls for model training; ChatGPT-User fetches pages when a user asks. "Sites that are opted out of OAI-SearchBot will not be shown in ChatGPT search answers", though they may still appear as navigation links.
@@ -58,6 +61,8 @@ The claim tables carry the verdicts of an independent audit (2026-11-23) by a re
 | Rewriting pages one method at a time; quotations, statistics or cited sources raised the visibility score 30 to 40%; biggest gains for lower-ranked pages; keyword stuffing didn't help | **supported** ("Cite Sources" +115.1% for the fifth-ranked result) | Aggarwal et al. 2024, HTML v3 |
 | The score is words in citing sentences, weighted toward the top of the answer | **supported** (position-adjusted word count) | Aggarwal et al. 2024 |
 | Four causes of a lost prompt; improve a weak page rather than publish a second | **one person's claim** as Granola's process, relayed by @wespreadjam; the case study describes checking whether a source leaves the brand "absent, inaccurate, outdated, incomplete" | @wespreadjam; Discovered Labs |
+| Temporary Chat alone gives a neutral baseline | **overstated**. Keep the same settings across fresh chats and use Unpersonalized where available. Location can still matter. | OpenAI search and Temporary Chat guides, 28 December 2026 |
+| Compare recommendations with and without a buyer constraint | **practitioner suggestion**. Jam sells AI visibility software. The example tests one detail at a time and makes no prediction about which app will appear. | @spreadjam, 27 December 2026 |
 | Sites blocking OAI-SearchBot "will not be shown in ChatGPT search answers" | **supported** | OpenAI crawlers |
 | Perplexity recommends allowing PerplexityBot | **supported** | Perplexity crawlers |
 | Google links only pages that are indexed and eligible for a snippet | **supported** | Google AI features |
