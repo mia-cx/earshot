@@ -2,7 +2,7 @@
 
 Research notes for module 7. Each lesson lists the principles it rests on, the strongest sources found, and an audit of every number and factual claim in the lesson.
 
-Every source below was opened and read in November 2026. Primary sources come first: Google Search Central, Google's help centres, the US court record, Bing, web.dev, Cloudflare, the AI companies' own crawler docs, and the GitHub repos the lessons name. Industry studies (Ahrefs, Backlinko, Advanced Web Ranking, SearchPilot, Whitespark) are correlational, vendor-run or expert surveys. The lessons label them that way and never state them as fact.
+Sources checked in November 2026 unless dated separately. Primary sources come first: Google Search Central, Google's help centres, the US court record, Bing, web.dev, Cloudflare, the AI companies' own crawler docs, and the GitHub repos the lessons name. Industry studies (Ahrefs, Backlinko, Advanced Web Ranking, SearchPilot, Whitespark) are correlational, vendor-run or expert surveys. The lessons label them that way and never state them as fact.
 
 Verdicts come from an audit that reopened each source for each claim:
 
@@ -169,6 +169,23 @@ Where a claim wasn't supported, the check names the fix made in the lesson.
 - Doorway abuse: city pages that funnel to one destination. **Supported**.
 - Google indexes thin pages slowly and removes them later. **One person's claim** (Korzhov), labelled.
 - A new domain never ranked; 1 to 4 pages a week. **One person's claim** (Dulait; TheoAGI's authors), labelled.
+
+### Ten software pages checked on 28 December 2026
+
+Qais calls all ten essential. **Unsupported.** The [post](https://x.com/Ahmadullah_Faiz/status/2136469261443027094) lists paths without results. These examples show what a reader can learn or do on each page. They establish neither traffic nor sales. The paths in the post are shorthand for page types.
+
+| Page | What the published example shows | What to borrow |
+| --- | --- | --- |
+| Alternatives | [Zapier](https://zapier.com/blog/slack-alternatives/) pairs Discord with always-on voice chat and Element with self-hosting. | Give each option a reason to switch. |
+| Comparison | [Asana vs Trello](https://asana.com/compare/asana-vs-trello) marks multiple project views as available in both. | Include ties. Check the rival's current plans before making your own claims. |
+| Use cases | [Stripe for SaaS](https://stripe.com/use-cases/saas) covers per-seat and metered billing, upgrades and downgrades. | Take one customer's job through a change in circumstances. |
+| Integrations | [Calendly and Zoom](https://calendly.com/integration/zoom) lists eligible plans and says meeting details appear in confirmations and calendar events. | Show what the other person receives. |
+| Free tools | [Shopify's margin calculator](https://www.shopify.com/tools/profit-margin-calculator) includes optional shipping and acquisition costs alongside the profit per sale. | Let buyers use their own numbers. |
+| Templates | [Atlassian's meeting minutes](https://www.atlassian.com/software/confluence/templates/meeting-notes) offers a reusable template and explains how to assign each action an owner and deadline. | Give people something to use at their next meeting. |
+| Changelog | [Linear's December 17 entry](https://linear.app/changelog/2026-12-17-orbit-launches) offers Workbench beta access, a Signals waitlist and a coming-soon label for Autopilot. | Say who can use a feature today and how. |
+| Glossary | [Ahrefs on orphan pages](https://ahrefs.com/seo/glossary/orphan-page) describes a deliberately unlinked guide and how to find and link accidental orphans. | Teach when to leave it alone. |
+| Pricing | [Figma plans](https://www.figma.com/pricing/) separate Full, Dev and Collab seats. | Show the unit buyers pay for. |
+| Documentation | [GitHub's Hello World](https://docs.github.com/en/get-started/using-github/hello-world) ends with checking the merged change on the Code tab. | Give readers a way to verify success. |
 
 ## Improve the pages that already rank (`improve-what-ranks.md`)
 
