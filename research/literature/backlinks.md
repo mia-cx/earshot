@@ -1,6 +1,6 @@
 # Backlinks: literature and claim check
 
-Research notes behind `content/backlinks/`. Every source below was opened and read on 2026-11-23. Anything not opened is marked "not verified" and kept out of the lessons.
+Research notes behind `content/backlinks/`. The initial source check was on 2026-11-23. Later checks are dated separately. Anything not opened is marked "not verified" and kept out of the lessons.
 
 The claim tables carry the verdicts of an independent audit (2026-11-23) by a reader who did not write the lessons and re-opened every source: **supported**, **overstated**, **misattributed**, **disputed**, **unsupported**, or **one person's claim** (labelled as such in the lesson). Where the lesson changed, the table says how.
 
@@ -85,6 +85,14 @@ The claim tables carry the verdicts of an independent audit (2026-11-23) by a re
 | PECR lets you email a company; consent needed for an individual or sole trader | **overstated**: LLPs and Scottish partnerships may be emailed too; other partnerships need consent like sole traders; a named person's work address still falls under UK GDPR. Lesson now says so and cites the ICO's B2B page | ICO: Electronic mail marketing; ICO: Business-to-business marketing |
 | Journalist platforms; some paid; no publication guaranteed | **one person's claim**, kept as a discovery list | @2whazzuup |
 | Vendors often feature customer stories with a link | **unsupported** as a generalisation: the post only says to find vendors that "could feature your story". Lesson now says a vendor that runs customer stories may feature yours | @borjafat |
+
+### Statistics pages, checked 2026-12-29
+
+| Claim | Audit verdict | Source |
+| --- | --- | --- |
+| Statistics pages earned 4.25 times their share of linking sites | **Supported** as Foundation's reported ratio of referring domain share to page share across 12,154 pages from 24 B2B brands. The published shares (4.1% and 1%) are rounded. The study doesn't isolate outreach, AI use or the effect of compiling other people's research. | [Ethan Crump, Foundation](https://foundationinc.co/lab/top-pages-b2b-backlinks/) |
+| Two writers linked to Sorank without being asked | **Supported** for the links to the TikTok and Wikipedia studies. **One person's claim** for the absence of outreach. The links don't establish who chose the source or whether AI helped. The author sells Sorank. | [Stargo Growth, source 2](https://stargogrowth.com/en/news/tiktok-citations-b2b-exporters/), [Top GEO Agencies, sources](https://topgeoagencies.net/research/wikipedia-ai-visibility-recommendation-share-2026), [Besson-Magdelain](https://x.com/thibaultbessonm/status/2137255597657452620) |
+| TikTok received 0.11 citations per 100 answers | **Supported** for Sorank's 2 November 2026 snapshot. 548 citations ÷ 498,158 answers × 100 rounds to 0.11. The sample covers client tracking questions, 87% French, August 2025 through October 2026. A domain counts once per recommended company per answer. The percentage of distinct answers citing it is unknown. | [TikTok study](https://www.sorank.com/data/tiktok-ai-citation-study), [counting method](https://www.sorank.com/data/ai-citation-methodology) |
 
 ## Lesson: Tricks with a price tag (`grey-zone.md`)
 

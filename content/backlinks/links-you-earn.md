@@ -7,7 +7,7 @@ description: Earn links by handing writers the list entry, number, fix or visual
 > [!TLDR]
 > - A link is a citation. Writers cite what makes their page better: a missing option, a citable number, a working replacement, a visual.
 > - Start with the roundups Google and AI already cite for your buying queries.
-> - Original statistics feed journalist requests, new links and AI answers at once.
+> - No data of your own? Trace a useful number to the study that measured it and show exactly what it counts.
 > - The cheapest links are ones you've already earned but never received.
 
 ## Make the writer's page better
@@ -41,14 +41,18 @@ In [one vendor's data](https://arxiv.org/abs/2606.20065), "best X for Y" roundup
 
 ## Give writers evidence to cite
 
-Writers need sources. Publish the number nobody else has and they link to you. AI engines quote the same evidence: in [Pranjal Aggarwal and colleagues' GEO study](https://arxiv.org/abs/2311.09735) (KDD 2024), adding statistics, quotations or cited sources made a test AI engine use 30 to 40% more of a page in its answers than before. They counted words in sentences that cite the page, weighted toward the top of the answer. That's a lift over the page's own baseline on a benchmark, not a share of real AI answers. Keyword stuffing didn't help.
+[Foundation](https://foundationinc.co/lab/top-pages-b2b-backlinks/) studied 12,154 pages from 24 B2B brands. Statistics pages made up about 1% of the pages and drew 4.1% of the linking sites. The study can't tell you whether anyone asked for those links.
+
+In [Pranjal Aggarwal and colleagues' GEO study](https://arxiv.org/abs/2311.09735) (KDD 2024), adding statistics, quotations or cited sources made a test AI engine use 30 to 40% more of a page in its answers than before. The researchers counted words in sentences that cite the page, giving more weight to words near the top. They didn't measure backlinks.
 
 > [!TRICK] Publish statistics people can cite
-> - Pick a question your buyers need answered.
-> - Publish original stats on it, explaining the sample and method so each number is checkable.
-> - Write each finding as a standalone sentence anyone can quote.
-> - Keep the research URL stable as you update findings, so links survive.
-> - Link the research to your relevant product pages.
+> 1. Put a buyer's question at the top of the page. If you have your own figures, lead with them. Explain what you counted, how and when. Keep customer details private.
+> 2. You can also start with public studies. Follow each number back to the team that measured it. In a sheet, record the figure, unit, sample size, market, dates and original URL.
+> 3. Check each row against the original table and method. If you can't verify a figure, leave it out and note why.
+> 4. Write each finding as a sentence someone can quote. Link the source beside it and explain what the figure means for your buyer.
+> 5. Show when you last checked the figures. Update the page at the same URL as new studies come out. Link to relevant product pages.
+>
+> [Stargo Growth](https://stargogrowth.com/en/news/tiktok-citations-b2b-exporters/) cites [Sorank's study](https://www.sorank.com/data/tiktok-ai-citation-study) of 498,158 AI answers to mostly French questions from August 2025 to October 2026. TikTok got **0.11 citations per 100 answers**. Can you write "0.11% of answers cited TikTok"? No. If one answer cites TikTok for three different companies, [Sorank counts three citations](https://www.sorank.com/data/ai-citation-methodology).
 
 > [!TRICK] Answer journalist requests
 > - Platforms: Qwoted, Featured, SourceBottle, ResponseSource, Dot Star Media (some are paid).
@@ -105,7 +109,10 @@ Existing articles already have readers. Find what's missing and hand it over.
 - [US Federal Trade Commission: CAN-SPAM Act, a compliance guide for business](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business)
 - [UK Information Commissioner's Office: Electronic mail marketing (PECR)](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/)
 - [UK Information Commissioner's Office: Business-to-business marketing](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/)
+- [Ethan Crump, Foundation, on backlinks to statistics pages](https://foundationinc.co/lab/top-pages-b2b-backlinks/)
+- [Sorank's TikTok study](https://www.sorank.com/data/tiktok-ai-citation-study), [its counting method](https://www.sorank.com/data/ai-citation-methodology) and [Stargo Growth's citation](https://stargogrowth.com/en/news/tiktok-citations-b2b-exporters/)
 - [@borjafat: 69 backlink tactics, ranked by tier](https://x.com/borjafat/status/2116164330014007296)
 - [@SimonHoiberg: finding the listicles Google and ChatGPT cite](https://x.com/SimonHoiberg/status/2119368837208686724)
 - [@2whazzuup: journalist platforms and free tools on developer platforms](https://x.com/2whazzuup/status/2119247229601062993)
 - [@TheoAGI: the one SEO/GEO playbook distilled from 66 articles](https://x.com/TheoAGI/status/2120163220312699025)
+- [@thibaultbessonm on checking and updating a statistics page](https://x.com/thibaultbessonm/status/2137255597657452620) (he sells Sorank, which automates backlink building)

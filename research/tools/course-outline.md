@@ -5,7 +5,7 @@ The course is **Free Game**: marketing and growth learned from zero, rewritten f
 Order teaches from scratch: what marketing is → writing → content and channels → launching and outreach → search → keeping users → agents → judgment and career. Foundations lesson 5 introduces the funnel; later modules fill in its stages.
 
 Each lesson lists the knowledge units it covers, by batch letter and exact `###` heading in `research/analysis/<batch>.md`:
-A = `a-business-content-video.md`, B = `b-x-growth.md`, C = `c-search.md`, D = `d-agents.md`, E = `e-fundamentals-outreach.md`, F = `f-buyer-questions.md`, G = `g-search-reports.md`.
+A = `a-business-content-video.md`, B = `b-x-growth.md`, C = `c-search.md`, D = `d-agents.md`, E = `e-fundamentals-outreach.md`, F = `f-buyer-questions.md`, G = `g-search-reports.md`, H = `h-statistics.md`.
 Every unit appears in exactly one lesson; duplicates across batches are listed together and must be merged into one treatment.
 
 ---
@@ -235,6 +235,7 @@ Summary: Which links matter, a weekly habit to earn them, and the tricks with a 
 - `03-links-you-earn.md` "Give people a reason to link"
   - C: Get into the roundups that Google and AI cite (earned route only)
   - C: Publish original statistics writers can cite
+  - H: Check a statistic against the original study (merge with C above)
   - C: Answer journalist requests with a quotable answer and a number
   - C: Mine competitors' backlinks for missing answers
   - C: Recover links you've already earned
