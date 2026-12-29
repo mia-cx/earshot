@@ -8,6 +8,14 @@
 - evidence: The post supplies the list. The ten examples in the SEO literature notes are separate checks of published pages. The post gives no evidence that every site needs all ten.
 - sources: 2136469261443027094
 
+### Decide when two questions need two pages
+- kind: trick
+- topic: seo
+- claim: A buyer's job and a feature can lead to different questions about the same product.
+- how: Draft the answer for the role and the answer for the feature. Remove the job title and merge equivalent answers. For a migration, show what the buyer can verify before leaving the old service.
+- evidence: Seven formats repeat Qais's first list. The follow-up adds professions, features and migration guides. Calendly and Linear supply the examples. The editing test is the course's application of the distinct-answer rule.
+- sources: 2137555555610976441
+
 ### Test one buyer constraint
 - kind: trick
 - topic: ai-search
