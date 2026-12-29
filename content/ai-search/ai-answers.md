@@ -28,7 +28,16 @@ For each question, ask:
 
 A page can climb in Google and barely move in ChatGPT, or gain AI mentions while organic traffic stays flat. [Mahe Chen and colleagues at the University of Toronto](https://arxiv.org/abs/2509.08919) found AI engines pick sources very differently from Google, and from each other. Assume good SEO means good AI visibility and you'll miss both gaps, so keep two sets of numbers.
 
-Search Console won't split them for you: Google counts [AI Overviews and AI Mode traffic](https://developers.google.com/search/docs/appearance/ai-features) inside the ordinary "Web" report.
+Google Search Console's [Generative AI report for Search](https://support.google.com/webmasters/answer/16984139) shows clicks, impressions and click-through rate (CTR) from AI Overviews and AI Mode together. You can group them by page, country, device or date. A site with few AI impressions may have no report yet.
+
+> [!TRICK] Find the share of clicks from Google's AI
+> Ross Simmonds suggests checking this monthly. Match the site, dates, search type and filters in both reports. If Generative AI shows 40 clicks and Web shows 500, AI accounted for 8% of Web clicks. The total is still 500. See *Let an agent run your SEO* for a prompt that does the maths.
+>
+> In Insights, look for the [Generative AI features card](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights). It's rolling out gradually. For query groups with more than 100 impressions, Google shows **impression share** in bands. A band of 20–40% means that share of AI answers for the group linked to your site. It tells you nothing about how many people clicked.
+>
+> Pick one declining group that comes up on sales calls. Check whether your page still answers the question. If the proof is out of date, refresh it and check again next month.
+
+If you also verify your YouTube, Instagram, TikTok or X profile in Search Console, you can check its AI traffic too. Choose the website on its own when you calculate its share. A property group can include all those profiles.
 
 **Each AI needs its own column too.** In one Ramp test, Claude passed on an exact offer with its link and step-by-step instructions, Perplexity mentioned it vaguely, and ChatGPT read the same pages but mentioned the offer 0 times in 32 days.
 
@@ -90,6 +99,8 @@ Skip the script on day one. Ten questions asked by hand in a spreadsheet get you
 - [Mahe Chen, Xiaoxuan Wang, Kaiwen Chen and Nick Koudas, *Generative Engine Optimization: How to Dominate AI Search* (2025)](https://arxiv.org/abs/2509.08919)
 - [Pranjal Aggarwal et al., *GEO: Generative Engine Optimization* (2024)](https://arxiv.org/abs/2311.09735)
 - [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google Search Console on the Generative AI report for Search](https://support.google.com/webmasters/answer/16984139)
+- [Google Search Central on AI clicks, query groups and impression share](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
 - [Microsoft Bing: Introducing AI Performance in Bing Webmaster Tools](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/)
 - [Jeremy Howard, *The /llms.txt file* (2024)](https://llmstxt.org/)
 - [@wespreadjam: Granola's buyer-decision workflow for AI search](https://x.com/wespreadjam/status/2115568290307469548)
@@ -99,3 +110,4 @@ Skip the script on day one. Ten questions asked by hand in a spreadsheet get you
 - [@TheoAGI: the one SEO/GEO playbook distilled from 66 articles](https://x.com/TheoAGI/status/2120163220312699025)
 - [@wespreadjam: buying-decision prompts and revenue over hundreds of variations](https://x.com/wespreadjam/status/2124249761339572689)
 - [@CrowdReply_io: Ramp's AI bot visits and how each AI passed on an offer](https://x.com/CrowdReply_io/status/2124253365165326674)
+- [@TheCoolestCool on measuring AI clicks and checking declining query groups](https://x.com/TheCoolestCool/status/2137560454277009462)

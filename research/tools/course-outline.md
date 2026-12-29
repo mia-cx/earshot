@@ -5,7 +5,7 @@ The course is **Free Game**: marketing and growth learned from zero, rewritten f
 Order teaches from scratch: what marketing is → writing → content and channels → launching and outreach → search → keeping users → agents → judgment and career. Foundations lesson 5 introduces the funnel; later modules fill in its stages.
 
 Each lesson lists the knowledge units it covers, by batch letter and exact `###` heading in `research/analysis/<batch>.md`:
-A = `a-business-content-video.md`, B = `b-x-growth.md`, C = `c-search.md`, D = `d-agents.md`, E = `e-fundamentals-outreach.md`, F = `f-buyer-questions.md`.
+A = `a-business-content-video.md`, B = `b-x-growth.md`, C = `c-search.md`, D = `d-agents.md`, E = `e-fundamentals-outreach.md`, F = `f-buyer-questions.md`, G = `g-search-reports.md`.
 Every unit appears in exactly one lesson; duplicates across batches are listed together and must be merged into one treatment.
 
 ---
@@ -219,6 +219,8 @@ Summary: How Google decides, the pages that sell, and improving what already ran
   - A: Post to GBP 2-3 times a week with neighbourhood-specific content
   - A: Fill the GBP services section and sync it with your website
   - A: Sequence local SEO fixes over five weeks, then execute weekly
+- `08-agent-seo.md` "Let an agent run your SEO"
+  - G: Give your agent a search report
 
 ## 08-backlinks: "Backlinks"
 
@@ -252,6 +254,7 @@ Summary: Which links matter, a weekly habit to earn them, and the tricks with a 
 Summary: Get recommended when buyers ask ChatGPT, Claude and Perplexity.
 
 - `01-ai-answers.md` "Track the questions buyers ask AI"
+  - G: Find the share of clicks from Google's AI
   - C: Measure AI visibility per buyer question, not per keyword
   - E: Track which brands AI assistants cite, weekly
 - `02-the-loop.md` "Fix why AI skips you"
