@@ -129,6 +129,12 @@ export const tools: Tool[] = [
 		lesson: 'seo/technical-basics'
 	},
 	{
+		name: 'Yandex Webmaster',
+		url: 'https://webmaster.yandex.com/',
+		what: 'Export clicks and impressions by URL so your agent can find your top pages on Yandex.',
+		lesson: 'seo/agent-seo'
+	},
+	{
 		name: 'IndexNow',
 		url: 'https://www.indexnow.org',
 		what: 'Tell Bing and other engines the moment a page changes. Google does not take part.',

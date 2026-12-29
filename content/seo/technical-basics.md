@@ -102,13 +102,13 @@ A third kind of bot fetches a page when a person asks the assistant about it: Ch
 
 ## Set up Bing too
 
-**Bing's index feeds Microsoft Copilot, and Bing shows where AI answers cited you.** Google doesn't. Bing's [AI Performance report](https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/) lists citations across Copilot, Bing and some partners, with the searches behind them. Setup takes about ten minutes.
+**Bing's index feeds Microsoft Copilot.** Bing's [AI Performance report](https://blogs.bing.com/search/2026/6/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare/) lists citations across Copilot, Bing and some partners. For clicks from Google's AI answers, see *Track the questions buyers ask AI*.
 
 > [!TRICK] Bing Webmaster Tools in ten minutes
 > 1. Sign in to Bing Webmaster Tools, open My Sites → Import, and import your site from Google Search Console. That [verifies the site and brings your sitemaps along](https://blogs.bing.com/webmaster/2019/9/Import-sites-from-Search-Console-to-Bing-Webmaster-Tools/).
 > 2. Check the sitemap is listed. Submit it if not.
 > 3. Turn on IndexNow, which notifies Bing (and [other engines that use it](https://www.indexnow.org/faq), not Google) the moment a page changes. Many site builders include it or offer a plugin. On Cloudflare, switch on [Crawler Hints](https://developers.cloudflare.com/cache/advanced-configuration/crawler-hints/).
-> 4. Open **AI Performance** to see how often Copilot, Bing's AI summaries and some partners cited each page, plus a sample of "grounding queries" (the searches the AI ran to find you). It counts citations, not clicks, and it's the closest thing to free citation data you'll get.
+> 4. Open **AI Performance** for citations by page and a sample of "grounding queries" (the searches the AI ran to find you). Use **Search Performance** for clicks. *Let an agent run your SEO* shows how to share that report.
 
 ## Fix buyer pages first
 
