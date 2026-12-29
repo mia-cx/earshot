@@ -187,6 +187,16 @@ Qais calls all ten essential. **Unsupported.** The [post](https://x.com/Ahmadull
 | Pricing | [Figma plans](https://www.figma.com/pricing/) separate Full, Dev and Collab seats. | Show the unit buyers pay for. |
 | Documentation | [GitHub's Hello World](https://docs.github.com/en/get-started/using-github/hello-world) ends with checking the merged change on the Code tab. | Give readers a way to verify success. |
 
+### Three more page types checked on 29 December 2026
+
+[Qais's follow-up](https://x.com/Ahmadullah_Faiz/status/2137555555610976441) repeats seven formats from the first list. The image adds three, all illustrated below. **Unsupported** as a publishing order. The post offers no comparison with writing blog posts first. [Google's URL guidance](https://developers.google.com/search/docs/crawling-indexing/url-structure) recommends readable, descriptive words. Qais's paths are examples.
+
+| Page | What the published example shows | What to borrow |
+| --- | --- | --- |
+| Profession | [Calendly for recruiters](https://calendly.com/solutions/recruiting) covers interview confirmations, reminders and follow-ups about next steps. | Follow a particular task through the buyer's day. |
+| Feature | [Calendly automated communication](https://calendly.com/scheduling/automated-communication) describes emails and texts before and after a meeting, for invitees, hosts and teammates. | Answer which messages can go to whom and when. |
+| Migration | [Jira to Linear](https://linear.app/docs/jira-to-linear) says a CSV import without Jira credentials leaves attachments as links. It tells readers to check the files in Linear and save any missing copies before shutting down Jira. | Name what could be lost and give buyers a check to run while they still have access. |
+
 ## Improve the pages that already rank (`improve-what-ranks.md`)
 
 **Principles.** A page Google already shows for a query has a measured starting point in Search Console. Readers skim, so the answer goes first (NN/g). Google can rank a page on one relevant passage. Internal links help Google find pages and learn what they're about.

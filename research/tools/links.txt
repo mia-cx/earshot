@@ -67,3 +67,4 @@ later	SearchForRyan	2133849732757836172	semantic content audit with embeddings
 later	fabienr34	2135464623382184244	Google's own Search Console MCP server
 later	Ahmadullah_Faiz	2136469261443027094	ten page types for a SaaS site
 later	spreadjam	2137259156029767964	test ChatGPT recommendations with buyer context
+later	Ahmadullah_Faiz	2137555555610976441	SEO page patterns for roles, features and migrations

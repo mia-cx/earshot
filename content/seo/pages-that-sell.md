@@ -46,7 +46,7 @@ Start with the question holding up a sale. These five kinds of pages can answer 
 - **Pricing.** "What will our whole team pay?" [Figma](https://www.figma.com/pricing/) prices each kind of seat separately. Show plan limits, discount terms and trial terms beside signup.
 - **Comparisons.** "Which of these two fits?" [Asana](https://asana.com/compare/asana-vs-trello) puts both products in the same table, including features Trello has too.
 - **Alternatives.** "What could we switch to?" [Zapier](https://zapier.com/blog/slack-alternatives/) groups Slack replacements by the reason to switch, from voice chat to self-hosting.
-- **Migration guides.** "What can we bring with us?" Show how to move from each competitor and what gets left behind.
+- **Migration guides.** "Can we shut down Jira after the move?" [Linear](https://linear.app/docs/jira-to-linear) explains when a CSV import leaves attachments as links back to Jira. Show what transfers and how to check it before cancelling.
 - **Feature and integration demos.** "Will clients get a Zoom link?" [Calendly](https://calendly.com/integration/zoom) tells you where the link appears when someone books and which plans support it.
 
 Put a trial or demo button on every one.
@@ -88,6 +88,14 @@ TheoAGI, who read 66 SEO articles for a playbook, says AI answers cite these dec
 5. Reuse existing answers instead of writing duplicates.
 6. Link the guide and the detail pages to each other, both ways.
 7. Expand into the same buyer's next problem.
+
+> [!TRICK] Decide when two questions need two pages
+> Qais suggests a page for a profession (`/for/[profession]`) and one for a feature (`/features/[feature]`). Draft the first sentence of each. Here are two ways to introduce Calendly's reminders.
+>
+> - **[For recruiters](https://calendly.com/solutions/recruiting).** Remind candidates about their interview, then follow up with next steps.
+> - **[Automated messages](https://calendly.com/scheduling/automated-communication).** Choose who gets an email or text before or after a meeting.
+>
+> Cross out the job title. If the two answers now say the same thing, keep one page. Here one explains what to tell candidates and the other explains which messages you can automate.
 
 ## Programmatic pages need real data
 
@@ -137,6 +145,7 @@ TheoAGI, who read 66 SEO articles for a playbook, says AI answers cite these dec
 - [Google Search Central: SEO link best practices](https://developers.google.com/search/docs/crawling-indexing/links-crawlable)
 - [Google Search Central: Spam policies for Google web search](https://developers.google.com/search/docs/essentials/spam-policies)
 - [@Ahmadullah_Faiz on ten kinds of pages for software companies](https://x.com/Ahmadullah_Faiz/status/2136469261443027094)
+- [@Ahmadullah_Faiz on pages for professions, features and switching products](https://x.com/Ahmadullah_Faiz/status/2137555555610976441)
 - [@borjafat: buyer keywords, purchase pages, topical authority, programmatic pages](https://x.com/borjafat/status/2116164330014007296)
 - [@korzhov_dm: programmatic SEO from one spreadsheet](https://x.com/korzhov_dm/status/2118984106335756532)
 - [@hridoyreh: keyword research tools](https://x.com/hridoyreh/status/2118957811581526027)

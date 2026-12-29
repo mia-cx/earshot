@@ -190,6 +190,7 @@ Summary: How Google decides, the pages that sell, and improving what already ran
   - C: Pick keywords from buyers' own words and intent
   - C: Build the pages buyers check before paying
   - F: Match the page to the question
+  - F: Decide when two questions need two pages
   - C: Build topical authority around a commercial page
   - C: Generate programmatic pages only where each one has distinct facts
   - E: Generate programmatic SEO pages from one spreadsheet (merge with the one above)
