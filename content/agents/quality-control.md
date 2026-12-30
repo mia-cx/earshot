@@ -6,7 +6,7 @@ description: Catch bot mistakes with a finish line, a fresh reviewer and spot ch
 
 > [!TLDR]
 > - AI does some tasks better than you and quietly fails at similar-looking ones, so every bot needs checks you set up front.
-> - When a draft is wrong, fix the charter, not the draft. Most bad output traces to missing input.
+> - When you change the bot's instructions, retry a job it got wrong and one it got right.
 > - Decide what "verified" means before the agent starts, and ask what each passing check didn't prove.
 > - Review with a fresh agent that sees only the finished work, and open the sources behind any summary.
 > - Start every bot at full review and drop to spot checks only after 9 of 10, then 18 of 20, clean reviewed runs.
@@ -32,6 +32,18 @@ If two rounds of corrections haven't got there, stop tweaking and rewrite the pr
 > Then for the top 3 reasons, tell me what was missing from the brief, and write each one as a check I can add to my charter.
 > ```
 > Add your most common reason to the charter as a pass/fail line. Hunt's example: a creative agency at a 70% average revision rate (one editor at 115%) found 40% of revisions came from incomplete briefs and 30% from onboarding gaps.
+
+If you only test when a bot should stop, a bot that always refuses gets a perfect score. [Anthropic recommends testing both sides of the decision](https://www.anthropic.com/research/demystifying-evals-for-ai-agents).
+
+> [!TRICK] Try the new rule on two old jobs
+> Save the input that tripped the bot up and one it handled well. Write down what would pass for each. Keep those answers out of the prompt.
+>
+> Say you ask what share of your Google Web clicks came from AI search. Your bot mixes up two months of [Search Console data](https://support.google.com/webmasters/answer/16984139). Add the rule "If the dates differ, flag the mismatch and skip the percentage."
+>
+> - **Different months.** May's 40 AI clicks and June's 500 Web clicks should get you a warning about the dates.
+> - **Same month.** June's 40 AI clicks and 500 Web clicks for the same site, search type and filters should get you 8%. The total stays 500.
+>
+> Run both jobs with the old and new charters. Use the same model and saved reports, with a fresh chat for each run. Compare all four replies with your answers. Keep the change only if the new charter passes both checks. Save them for the next edit.
 
 ## Define "verified" before the agent starts
 
@@ -100,6 +112,11 @@ Hunt puts the AI error rate at 1 to 5% (his estimate), which clients won't accep
 - [Jie Huang et al., *Large language models cannot self-correct reasoning yet* (2024)](https://arxiv.org/abs/2310.01798)
 - [Arjun Panickssery, Samuel R. Bowman, Shi Feng, *LLM evaluators recognize and favor their own generations* (2024)](https://arxiv.org/abs/2404.13076)
 - [Amos Tversky, Daniel Kahneman, *Belief in the law of small numbers* (1971)](https://doi.org/10.1037/h0031322)
+- [Anthropic, *Demystifying evals for AI agents*](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+- [Google Search Console Help, *Generative AI performance report (Search)*](https://support.google.com/webmasters/answer/16984139)
+- [Lauren Tan's example of recording how to verify each behaviour](https://github.com/poteto/verification-skill-example)
 - [@huntkyle: revision diagnostic and the review ladder](https://x.com/huntkyle/status/2118086670918750341)
 - [@addyosmani: defining verified, green checks and spot checks](https://x.com/addyosmani/status/2117512471930167377)
 - [@EianLu: fresh-agent review before paid generation](https://x.com/EianLu/status/2118317430665613741)
+- [@kloss_xyz on comparing one change against the same examples (card 19)](https://x.com/kloss_xyz/status/2138039990378705264)
+- [@hodu382759 on turning repeat mistakes into checks](https://x.com/hodu382759/status/2138145800559694043)

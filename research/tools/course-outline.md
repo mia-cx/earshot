@@ -5,7 +5,7 @@ The course is **Free Game**: marketing and growth learned from zero, rewritten f
 Order teaches from scratch: what marketing is → writing → content and channels → launching and outreach → search → keeping users → agents → judgment and career. Foundations lesson 5 introduces the funnel; later modules fill in its stages.
 
 Each lesson lists the knowledge units it covers, by batch letter and exact `###` heading in `research/analysis/<batch>.md`:
-A = `a-business-content-video.md`, B = `b-x-growth.md`, C = `c-search.md`, D = `d-agents.md`, E = `e-fundamentals-outreach.md`, F = `f-buyer-questions.md`, G = `g-search-reports.md`, H = `h-statistics.md`.
+A = `a-business-content-video.md`, B = `b-x-growth.md`, C = `c-search.md`, D = `d-agents.md`, E = `e-fundamentals-outreach.md`, F = `f-buyer-questions.md`, G = `g-search-reports.md`, H = `h-statistics.md`, I = `i-agent-checks.md`.
 Every unit appears in exactly one lesson; duplicates across batches are listed together and must be merged into one treatment.
 
 ---
@@ -348,6 +348,7 @@ Summary: Marketing as code, bots with one job each, and a coordinator that keeps
 - `05-quality-control.md` "Check the work before it ships"
   - D: Fix the brief, not the draft
   - D: Run a revision diagnostic on your past feedback
+  - I: Try the new rule on two old jobs
   - D: Step human review down with a QA maturity arc
   - A: Review AI work with a fresh agent that sees only the artefact
   - D: Define "verified" before the agent starts

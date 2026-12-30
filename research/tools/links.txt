@@ -70,3 +70,5 @@ later	spreadjam	2137259156029767964	test ChatGPT recommendations with buyer cont
 later	Ahmadullah_Faiz	2137555555610976441	SEO page patterns for roles, features and migrations
 later	TheCoolestCool	2137560454277009462	Search Console AI clicks, query groups and monthly reporting
 later	thibaultbessonm	2137255597657452620	Check statistics against the studies writers cite
+later	kloss_xyz	2138039990378705264	Compare two versions of a bot on the same examples
+later	hodu382759	2138145800559694043	Turn a repeated mistake into a check with evidence
