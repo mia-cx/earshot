@@ -2,7 +2,7 @@
 
 Question: what do primary sources say about the principles the agents lessons rest on, and which of the posts' claims hold up?
 
-Written for a fresh agent. Every source below was opened and read on 2026-11-23 unless marked "not verified".
+Written for a fresh agent. Sources were checked on 2026-11-23 unless dated separately or marked "not verified".
 
 The claim tables carry the verdicts of an independent audit (2026-11-23) by a reader who did not write the lessons and re-opened every source: **supported**, **overstated**, **misattributed**, **disputed**, **unsupported**, or **one person's claim** (a practitioner's number, labelled as such in the lesson, which DIRECTION keeps in). Where the lesson changed, the table says how.
 
@@ -147,6 +147,17 @@ Principles: AI quality is uneven in ways you can't see in advance (Dell'Acqua et
 | A bot that fails 1 run in 5 still scores 9 of 10 about 38% of the time | **supported** (binomial: 0.8¹⁰ + 10 × 0.2 × 0.8⁹ = 0.376) | Arithmetic above |
 | People trust small samples too much | **supported** | Tversky and Kahneman 1971, abstract |
 | $1.4M agency misspelled client names; $2.1M agency wanted QA without a checklist | **one person's claim** | @huntkyle |
+
+#### Trying a revised rule, checked 2026-12-30
+
+| Claim | Audit verdict | Source |
+| --- | --- | --- |
+| Test a real failure alongside a case that already worked | **Supported** as a testing method. Anthropic recommends turning reported failures into tasks, testing both sides of a decision and rerunning previously successful tasks. The two examples are a starting point, too few to estimate reliability. | [Anthropic, Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents), steps 1–3 and regression evals |
+| Change one instruction and compare the results on the same inputs | **Practitioner advice** from [Kloss, card 19](https://x.com/kloss_xyz/status/2138039990378705264). The card labels its comparison an example. No evidence for a hundredfold productivity gain. | [Bot optimizer card](https://pbs.twimg.com/media/HavUy1SbYAAn13s.jpg) |
+| Keep a repeatable check and the result that demonstrates it | **Supported** as a worked pattern. [Hodu](https://x.com/hodu382759/status/2138145800559694043) recommends saving proof and turning repeated mistakes into checks. Tan's fictional desktop app lists expected behaviours, alternative paths and evidence. The [video](https://x.com/0xCodez/status/2137619388945604997) labels its board an unofficial concept. It cannot establish the team's output or its cause. | [Lauren Tan, verification-skill-example](https://github.com/poteto/verification-skill-example) |
+| 40 AI clicks out of 500 Web clicks is 8% | **Illustration** from the AI search lesson. Use complete chart totals for the same property, search type, dates and filters. Search AI clicks already count toward Web. May's clicks cannot establish June's share. | [Google Search Console Help](https://support.google.com/webmasters/answer/16984139) |
+
+Of the seven linked projects, only Tan's verification example supplies the pattern used here. [Noodle](https://github.com/poteto/noodle) orchestrates agents, [how](https://github.com/poteto/how) explains code and [brainmaxxing](https://github.com/poteto/brainmaxxing) stores notes. [pstack](https://github.com/cursor/plugins/tree/main/pstack) lists 22 playbooks and includes the overnight request. [Playwright](https://github.com/microsoft/playwright) drives browsers and [Bombadil](https://github.com/antithesishq/bombadil) checks properties of interfaces. None is needed to compare two reports.
 
 ### Put a coordinator over your bots (`run-a-team.md`)
 
